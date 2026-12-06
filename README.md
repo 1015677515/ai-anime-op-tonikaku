@@ -9,16 +9,13 @@
 
 ## 成品预览
 
-`成品样帧/` 里放了 30 张不同镜头的成片原帧（1920×1088 PNG），可直接看效果：
-
-| 样帧 | 内容 |
+| | |
 |---|---|
-| `01_S2_A唤醒_星空.png` | 星空下的鲸鱼女仆 |
-| `14_B-4_B浴巾_粉卡.png` | 卡片分屏（粉卡 + 人物） |
-| `24_S19_标题_放大.png` | 标题动画 |
-| `30_S24_花拱_A.png` | 结尾花拱 |
+| ![](images/preview-01-s2-starry.png)<br>**S2 · 星空下的鲸鱼女仆** | ![](images/preview-02-s9-closeup.png)<br>**S9 · 面部特写** |
+| ![](images/preview-03-b4-pink-card.png)<br>**B-4 · 卡片分屏（粉卡 + 人物）** | ![](images/preview-04-s14-dragons.png)<br>**S14 · 双龙红蓝交替** |
+| ![](images/preview-05-s19-title.png)<br>**S19 · 标题动画** | ![](images/preview-06-s24-arch.png)<br>**S24 · 结尾花拱** |
 
-完整清单见 `成品样帧/index.csv`。
+`成品样帧/` 里另有 **30 张**不同镜头的成片原帧（1920×1088 PNG 无损），完整清单见 `成品样帧/index.csv`。
 
 ## 项目数字
 
