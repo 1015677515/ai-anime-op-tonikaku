@@ -1,0 +1,23 @@
+subject_definitions:
+<Subject 1> is the target character whose appearance comes from <Picture 1>: a young whale-maid girl with very long wavy hair that runs from deep navy blue at the roots to bright cyan-blue at the tips, one single loop of hair standing up above her head, a pair of dark navy whale-fin ears at the sides of her head, deep blue eyes, a white lace maid headdress with ruffled trim and a small blue bow, a dark navy maid dress with white ruffled puff sleeves, a white vertically frilled bodice front, a navy corset panel with small gold buttons, a white ruffled apron carrying a small dark whale motif, a large white bow at the back of her waist, a blue-and-white vertically striped underskirt with gold embroidery along its hem, white tights and dark navy Mary-Jane shoes. Her position, pose, gesture timing and motion come from the figure in <Video 1>.
+<Video 1> is the source video being edited.
+
+summary:
+[video editing + reference generation] The target video is an edited version of <Video 1> in which exactly one thing changes: the long rose-pink-haired girl in the pink apron is completely replaced by <Subject 1>. her long rose-pink hair, the purple hair band, the white shirt, the bright pink apron with its white ties and the small phone in her hand are all gone, and in their place she has the appearance defined by <Picture 1>. Everything else is carried over from <Video 1> unchanged: the split-screen layout with the flat pale blue panel on the left and the live painted scene, a kitchen: a dark blue tiled wall running across the background, a pale counter, a wooden cabinet with an old television on it at the left, and a bright window above the counter washed out to white, the exact pose and the full timing of the shot.
+
+retention_analysis:
+<Subject 1>: partially_preserved - the figure keeps her spot, her scale, her framing and her motion inside the live half of the frame; her long rose-pink hair, the purple hair band, the white shirt, the bright pink apron with its white ties and the small phone in her hand are removed and replaced by the appearance of <Picture 1>.
+<Video 1>: fully_preserved - the split-screen layout, the flat pale blue panel on the left, a kitchen: a dark blue tiled wall running across the background, a pale counter, a wooden cabinet with an old television on it at the left, and a bright window above the counter washed out to white and the locked-off camera are all kept exactly.
+
+detailed_description:
+The target video keeps the flat 2D cel-shaded anime style of <Video 1>, with hard-edged flat colour fills and clean uniform linework. The frame is a fixed SPLIT-SCREEN composition that never changes: the right half of the picture area is a flat pale blue panel with delicate white floral flourishes at its top and bottom edges and a small white heart-and-leaf motif near the lower edge, and the other half holds the live painted scene. The boundary between the panel and the scene stays fixed in every frame, and the panel is completely empty with no lettering inside it. The camera is completely locked off: it does not pan, does not tilt, does not zoom and does not roll. The picture fills the entire frame with no black bars at the top or the bottom. This segment is 36 frames at twenty-four frames per second, about 1.500 seconds long.
+
+[Shot 1] During 00:00.000-00:1.500, one continuous shot, no cut.
+
+<Subject 1> is inside the live half of the frame in front of a kitchen: a dark blue tiled wall running across the background, a pale counter, a wooden cabinet with an old television on it at the left, and a bright window above the counter washed out to white. she stands at the counter with her back partway to the camera and a small phone in one hand, then from about 00:00.500 she turns toward the camera and from about 00:00.792 she lifts the phone up beside her face and holds it there with her mouth moving as she talks
+
+Every frame of this shot shows the same <Subject 1>, with no figure carrying any of the removed features anywhere in the frame. The right half stays a flat empty panel with its white floral ornaments, with no text, no lettering and no logo, and no other person enters the live half.
+
+overall_soundscape: N/A
+
+non_diegetic_music: N/A

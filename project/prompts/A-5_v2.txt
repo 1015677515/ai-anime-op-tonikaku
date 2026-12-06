@@ -1,0 +1,29 @@
+subject_definitions:
+<Subject 1> is the target character whose appearance comes from <Picture 1>: a young whale-maid girl with very long wavy hair that runs from deep navy blue at the roots to bright cyan-blue at the tips, one single loop of hair standing up above her head, a pair of dark navy whale-fin ears at the sides of her head, deep blue eyes, and a white lace maid headdress with ruffled trim and a small blue bow. In this shot she is bare-shouldered and bare-backed above the water line: her shoulders, collarbones and the tops of her arms are exposed with no clothing covering them, and only the plain white draped fabric of a bath towel or the water surface itself hides the rest at the bottom of the frame. Her cheeks carry a blush that is drawn as a few thin separate line strokes, not as a filled colour patch. Her position, pose, gesture timing and motion come from the girl in <Video 1>.
+<Video 1> is the source video being edited.
+
+summary:
+[video editing + reference generation] The target video is an edited version of <Video 1> in which exactly one thing changes: the bare-shouldered girl in the pool is completely replaced by <Subject 1>. The rose-pink hair, the small purple hair band behind her ear, the peach-pink skin tone and the red-pink eyes of the original girl are gone, and in their place she has the navy-to-cyan wavy hair with its single loop, the wing-like whale-fin ears, the white lace maid headdress, the deep blue eyes and the pale skin of <Picture 1>. The cheeks keep a blush rendered as a few thin separate line strokes. Everything else is carried over from <Video 1> unchanged: the split-screen layout with the flat pale blue panel and its white floral border on the right half, the pastel pale-green wall in the background, the wide teal-green band of pool water with its paler surface line, the bare shoulders above the water, the closed eyes that open, the slow lift of the chin, and the full timing of the shot.
+
+retention_analysis:
+<Subject 1>: partially_preserved - the left figure keeps her spot in the left half of the frame, her scale from the chest up, the bare shoulders and collarbones, the level of the water line across her chest, the closed eyes that open into a calm look, the slow upward lift of her chin, the small tilt of her head and the blush rendered as thin separate line strokes; her rose-pink hair, the small purple hair band, the peach-pink skin tone and the red-pink eyes are removed and replaced by the navy-to-cyan wavy hair with its single loop, the whale-fin ears, the white lace headdress, the pale skin and the deep blue eyes of <Picture 1>.
+<Video 1>: fully_preserved - the split-screen layout with the pale blue panel and its white floral border on the right, the pastel pale-green wall, the teal-green pool water and its paler surface line, the locked-off camera and the timing are all kept exactly.
+
+detailed_description:
+The target video keeps the flat 2D cel-shaded anime style of <Video 1>, with hard-edged flat colour fills and clean uniform linework. The frame is a fixed SPLIT-SCREEN composition that never changes: the RIGHT half of the picture area is a flat pale blue panel framed by delicate white floral ornaments running along its edges, and the LEFT half holds the live painted scene. The panel is completely empty with no lettering inside it, and the vertical boundary between panel and scene stays fixed in every frame. The camera is completely locked off: it does not pan, does not tilt, does not zoom and does not roll. The picture fills the entire frame with no black bars at the top or the bottom. This segment is 36 frames at twenty-four frames per second, about 1.500 seconds long.
+
+[Shot 1] During 00:00.000-00:01.500, one continuous shot, no cut.
+
+<Subject 1> sits in the pool in the left half of the picture area, seen from the chest up in a near left-facing profile with her face turned toward the left edge. The pastel pale-green wall fills the background above a wide teal-green band of water whose paler surface line runs horizontally behind her shoulder, and the water line crosses her chest so that only her bare shoulders, collarbones, throat and the tops of her arms show above it, with white draped fabric at the bottom edge of the frame.
+
+From 00:00.000 to 00:00.292 her eyes are closed and her chin rests level, her mouth closed and relaxed, and the thin separate blush strokes sit on her cheek.
+
+From 00:00.292 to 00:00.875 her eyes open and she looks up and slightly forward, and her chin lifts slowly and steadily in one smooth unhurried motion so that her throat lengthens and her face rises into the pale light. Her head does not drop at any point: the chin stays lifted and only the direction of her gaze changes.
+
+From 00:00.875 to 00:01.500 her chin stays lifted while her head turns a little further toward the left and her eyes settle downward, her gaze lowering while the line of her jaw and throat stays raised. Her bare shoulders stay still, the water line stays level across her chest, and the thin blush strokes on her cheek do not change.
+
+Every frame of this shot shows the same <Subject 1> and no figure with rose-pink hair, no purple hair band, no peach-pink skin tone and no red-pink eyes anywhere in the frame. The right half stays a flat empty pale blue panel with its white floral border, with no text, no lettering and no logo, and no other person enters the left half.
+
+overall_soundscape: N/A
+
+non_diegetic_music: N/A

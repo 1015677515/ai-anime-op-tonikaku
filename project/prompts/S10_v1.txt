@@ -1,0 +1,35 @@
+subject_definitions:
+<Subject 1> is the target character on the LEFT, whose appearance comes from <Picture 1>: a young woman with very long straight black hair reaching past her hips, a wide black witch-like hat with a curved brim and a small cross ornament, a black-and-white maid-style outfit with a white apron panel carrying a small dark emblem, long black bell sleeves, a black ribbon at the throat, black tights and black shoes, and a large fluffy black cat-like tail trailing behind her. Her hands are bare and pale. Her position, pose and motion come from the dark-blue-short-haired girl on the left of <Video 1>.
+<Subject 2> is the target character in the MIDDLE, whose appearance comes from <Picture 2>: a young woman with long wavy silver-white hair, a small blue-and-white hair flower on one side, a black corset bodice with a white frilled blouse beneath it, a long deep navy-blue cape-like overskirt with a white scalloped hem, a white layered underskirt, a small black choker and black Mary-Jane shoes. Her hands are bare and pale. Her position, pose and motion come from the middle girl of <Video 1>.
+<Subject 3> is the target character on the RIGHT, whose appearance comes from <Picture 3>: a young woman with long straight pale blue hair and a small blue-white maid headdress at the back of her head, a white frilled maid dress with a deep blue cape and a deep blue overskirt with a pale embroidered hem, long sleeves with white cuffs, and blue shoes. Her hands are bare and pale. Her position, pose and motion come from the pale-blue-haired girl on the right of <Video 1>.
+<Video 1> is the source video being edited.
+
+summary:
+[video editing + reference generation] The target video is an edited version of <Video 1> in which exactly one thing changes: the three girls standing in the upper half of the frame are replaced, one for one, by <Subject 1>, <Subject 2> and <Subject 3>. The dark-blue short-haired girl on the left is replaced by <Subject 1>, the pink-purple twin-tailed girl in the mint-green apron holding the broom is replaced by <Subject 2>, and the pale-blue-haired girl on the right is replaced by <Subject 3>. Everything else is carried over from <Video 1> unchanged: the split-screen layout with the live scene in the upper half and the large pale pink lace-framed panel filling the lower half, the sky, the house with its dark tiled roof and the tall green trees, the stone signboard of the bathhouse, the white metal fence, the three girls' positions, their poses, the broom held upright in the middle, the small bobbing motions and the full timing of the shot.
+
+retention_analysis:
+<Subject 1>: partially_preserved - the left figure keeps her spot, her scale, her stance with both hands held in front of her chest, and her small bobbing motion; her dark-blue bob, her yellow-orange dress and her black tights are removed and replaced by the black witch hat, the long black hair, the black cat tail and the black-and-white maid outfit of <Picture 1>.
+<Subject 2>: partially_preserved - the middle figure keeps her spot, her scale, the upright broom held in both hands, the pale mint-green apron shape and her small swaying motion; her pink-purple twin tails, her hair ribbons and her mint dress are removed and replaced by the silver-white wavy hair, the black corset and the navy cape overskirt of <Picture 2>.
+<Subject 3>: partially_preserved - the right figure keeps her spot, her scale, her clasped hands in front of her chest and her gentle sway; her pale-blue hair and her lavender top and white trousers are removed and replaced by the pale blue hair, the white maid headdress, the deep blue cape and the white frilled maid dress of <Picture 3>.
+<Video 1>: fully_preserved - the split-screen layout, the pale pink lace-framed empty panel in the lower half, the sky, the house, the trees, the signboard, the fence, the locked-off camera and the timing are all kept exactly.
+
+detailed_description:
+The target video keeps the flat 2D cel-shaded anime style of <Video 1>, with hard-edged flat colour fills and clean uniform linework. The frame is a fixed SPLIT-SCREEN composition that never changes: the upper part of the picture area holds the painted scene and the lower part holds a large flat pale pink panel with a thin white inner border and a white floral lace ornament in its bottom right corner, and the panel is completely empty with no lettering inside it. The horizontal boundary between the scene and the panel, and the pale pink border around it, stay fixed in every frame. The camera is completely locked off: it does not pan, does not tilt, does not zoom and does not roll. The black letterbox bars stay fixed at the top and bottom of every frame.
+
+[Shot 1] During 00:00.000-00:01.500, one continuous shot, no cut.
+
+From 00:00.000 to 00:01.500, the three figures stand in a row in the upper half of the frame in front of a large traditional house with a dark tiled roof and a curved entrance canopy, with tall green trees on the right, a pale blue sky with soft clouds above and a white metal fence running behind them.
+
+<Subject 1> stands on the left, seen from head to below the knee, facing the camera with both hands held loosely in front of her chest: her long straight black hair falls past her hips, the wide black witch hat sits on her head, the black-and-white maid outfit with its white apron panel and long black bell sleeves covers her, and the large fluffy black cat-like tail tips out behind her hip and sways slightly.
+
+<Subject 2> stands in the middle, holding a long wooden broom upright in both hands so that its bristles rest on the ground beside her foot: her long wavy silver-white hair falls over the shoulder of her deep navy cape, the black corset and the white frilled blouse show at her chest, the white scalloped hem of the cape skirt hangs beside her knees, and her body sways a little from side to side.
+
+<Subject 3> stands on the right with her hands clasped in front of her chest: her long straight pale blue hair falls past her waist, the small maid headdress sits at the back of her head, the deep blue cape and the white frilled maid dress with its pale embroidered hem cover her, and her head tilts and settles in a gentle sway.
+
+The pale pink panel in the lower half of the frame stays empty and unchanged for the whole shot, and nothing is written on it.
+
+Every frame of this shot shows the same <Subject 1> on the left, <Subject 2> in the middle and <Subject 3> on the right, with no dark-blue short-haired girl in a yellow-orange dress, no pink-purple twin-tailed girl in a mint apron and no pale-blue-haired girl in a lavender top anywhere in the frame. The lower half stays a flat empty pale pink panel with its white border and floral lace corner, with no text, no lettering and no logo.
+
+overall_soundscape: N/A
+
+non_diegetic_music: N/A

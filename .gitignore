@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# 虚拟环境
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 临时文件
+_tmp/
+_tmp*/
+_work/
+_sheets/
+_batch.jsonl
+_batch_log.txt
+_progress.json
+_PAUSE_GATE
+*.bak
+*.bak_*
+*_旧版*
+
+# 本项目特有：以 _ 开头的临时脚本/目录不上传
+_*.py
+_*/
+
+# 密钥（绝不提交）
+*.key
+*密钥*
+*secret*
+.env
+.env.*

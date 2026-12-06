@@ -1,0 +1,377 @@
+{
+ "1": {
+  "class_type": "UNETLoader",
+  "inputs": {
+   "unet_name": "minimax_h3_ref2va_pruned_w6a8.safetensors",
+   "weight_dtype": "default"
+  }
+ },
+ "3": {
+  "class_type": "CLIPLoader",
+  "inputs": {
+   "clip_name": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+   "type": "minimax",
+   "device": "default"
+  }
+ },
+ "4": {
+  "class_type": "VAELoader",
+  "inputs": {
+   "vae_name": "minimax_h3_video_vae_fp16.safetensors"
+  }
+ },
+ "5": {
+  "class_type": "VAELoader",
+  "inputs": {
+   "vae_name": "minimax_h3_audio_vae_fp32.safetensors"
+  }
+ },
+ "6": {
+  "class_type": "LoadImage",
+  "inputs": {
+   "image": "A.png"
+  }
+ },
+ "7": {
+  "class_type": "LoadVideo",
+  "inputs": {
+   "file": "S2_ref.mp4"
+  }
+ },
+ "8": {
+  "class_type": "GetVideoComponents",
+  "inputs": {
+   "video": [
+    "7",
+    0
+   ]
+  }
+ },
+ "30": {
+  "class_type": "MiniMaxLowVRAMAttention",
+  "inputs": {
+   "model": [
+    "1",
+    0
+   ],
+   "head_chunks": 1
+  }
+ },
+ "31": {
+  "class_type": "MiniMaxChunkFeedForward",
+  "inputs": {
+   "model": [
+    "30",
+    0
+   ],
+   "chunks": 1,
+   "seq_threshold": 4096
+  }
+ },
+ "9": {
+  "class_type": "MiniMaxH3ReferenceToVideo",
+  "inputs": {
+   "clip": [
+    "3",
+    0
+   ],
+   "prompt": "<在此填入二采提示词，通常与一采共用>",
+   "width": 1344,
+   "height": 768,
+   "length": 39,
+   "ref_image_size": "match",
+   "vae": [
+    "4",
+    0
+   ],
+   "audio_vae": [
+    "5",
+    0
+   ],
+   "ref_images.ref_image_0": [
+    "6",
+    0
+   ],
+   "ref_videos.ref_video_0": [
+    "8",
+    0
+   ]
+  }
+ },
+ "10": {
+  "class_type": "RandomNoise",
+  "inputs": {
+   "noise_seed": 0
+  }
+ },
+ "11": {
+  "class_type": "BasicGuider",
+  "inputs": {
+   "model": [
+    "31",
+    0
+   ],
+   "conditioning": [
+    "9",
+    0
+   ]
+  }
+ },
+ "12": {
+  "class_type": "KSamplerSelect",
+  "inputs": {
+   "sampler_name": "res_multistep"
+  }
+ },
+ "13": {
+  "class_type": "BasicScheduler",
+  "inputs": {
+   "model": [
+    "1",
+    0
+   ],
+   "scheduler": "simple",
+   "steps": 8,
+   "denoise": 1.0
+  }
+ },
+ "14": {
+  "class_type": "SamplerCustomAdvanced",
+  "inputs": {
+   "noise": [
+    "10",
+    0
+   ],
+   "guider": [
+    "11",
+    0
+   ],
+   "sampler": [
+    "12",
+    0
+   ],
+   "sigmas": [
+    "13",
+    0
+   ],
+   "latent_image": [
+    "9",
+    1
+   ]
+  }
+ },
+ "406": {
+  "class_type": "LTXVSeparateAVLatent",
+  "inputs": {
+   "av_latent": [
+    "14",
+    0
+   ]
+  }
+ },
+ "407": {
+  "class_type": "MinimaxH3LatentUpscaler3D",
+  "inputs": {
+   "latent": [
+    "406",
+    0
+   ],
+   "model_name": "minimax_h3_latent_upscaler_3d_fp16.safetensors",
+   "mode": "scale by multiplier",
+   "mode.scale": 1.5,
+   "align": 32,
+   "enable_temporal_chunking": false,
+   "force_unload": false,
+   "device": "cuda",
+   "precision": "fp16"
+  }
+ },
+ "408": {
+  "class_type": "LTXVConcatAVLatent",
+  "inputs": {
+   "video_latent": [
+    "407",
+    0
+   ],
+   "audio_latent": [
+    "406",
+    1
+   ]
+  }
+ },
+ "20": {
+  "class_type": "MiniMaxLowVRAMAttention",
+  "inputs": {
+   "model": [
+    "1",
+    0
+   ],
+   "head_chunks": 2
+  }
+ },
+ "21": {
+  "class_type": "MiniMaxChunkFeedForward",
+  "inputs": {
+   "model": [
+    "20",
+    0
+   ],
+   "chunks": 2,
+   "seq_threshold": 4096
+  }
+ },
+ "22": {
+  "class_type": "MiniMaxH3ReferenceToVideo",
+  "inputs": {
+   "clip": [
+    "3",
+    0
+   ],
+   "prompt": "<在此填入二采提示词，通常与一采共用>",
+   "width": 2016,
+   "height": 1152,
+   "length": 39,
+   "ref_image_size": "match",
+   "vae": [
+    "4",
+    0
+   ],
+   "audio_vae": [
+    "5",
+    0
+   ],
+   "ref_images.ref_image_0": [
+    "6",
+    0
+   ],
+   "ref_videos.ref_video_0": [
+    "8",
+    0
+   ]
+  }
+ },
+ "40": {
+  "class_type": "KSamplerSelect",
+  "inputs": {
+   "sampler_name": "res_multistep"
+  }
+ },
+ "41": {
+  "class_type": "RandomNoise",
+  "inputs": {
+   "noise_seed": 43
+  }
+ },
+ "42": {
+  "class_type": "ManualSigmas",
+  "inputs": {
+   "sigmas": "0.5, 0.35, 0.17, 0.04, 0.0"
+  }
+ },
+ "43": {
+  "class_type": "BasicGuider",
+  "inputs": {
+   "model": [
+    "21",
+    0
+   ],
+   "conditioning": [
+    "22",
+    0
+   ]
+  }
+ },
+ "44": {
+  "class_type": "SamplerCustomAdvanced",
+  "inputs": {
+   "noise": [
+    "41",
+    0
+   ],
+   "guider": [
+    "43",
+    0
+   ],
+   "sampler": [
+    "40",
+    0
+   ],
+   "sigmas": [
+    "42",
+    0
+   ],
+   "latent_image": [
+    "408",
+    0
+   ]
+  }
+ },
+ "60": {
+  "class_type": "MMH3TemporalSplitParamsV10",
+  "inputs": {
+   "split": 107,
+   "anchor_strength": 0.0,
+   "motion_anchor_frames": "22"
+  }
+ },
+ "61": {
+  "class_type": "MMH3SpatialSplitParamsV10",
+  "inputs": {
+   "tile": 1024
+  }
+ },
+ "50": {
+  "class_type": "MMH3SplitUpscale",
+  "inputs": {
+   "samples": [
+    "44",
+    0
+   ],
+   "temporal_params": [
+    "60",
+    0
+   ],
+   "spatial_params": [
+    "61",
+    0
+   ],
+   "color_match": true,
+   "seam_polish": "off",
+   "seam_denoise": 1.0
+  }
+ },
+ "70": {
+  "class_type": "VAEDecode",
+  "inputs": {
+   "samples": [
+    "50",
+    0
+   ],
+   "vae": [
+    "4",
+    0
+   ]
+  }
+ },
+ "71": {
+  "class_type": "CreateVideo",
+  "inputs": {
+   "images": [
+    "70",
+    0
+   ],
+   "fps": 24.0
+  }
+ },
+ "72": {
+  "class_type": "SaveVideo",
+  "inputs": {
+   "video": [
+    "71",
+    0
+   ],
+   "filename_prefix": "video/NCOP_S2_v1_A_39f_2cai",
+   "format": "auto"
+  }
+ }
+}

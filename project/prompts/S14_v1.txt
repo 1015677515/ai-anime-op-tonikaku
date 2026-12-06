@@ -1,0 +1,31 @@
+subject_definitions:
+<Subject 1> is the target character in the FOREGROUND, whose appearance comes from <Picture 1>: a tall young woman with very long straight silver-white hair falling past her waist, a pair of pale curved dragon-like horns on her head, pale lilac eyes, a white and pale violet gown with a high collar, layered pale violet drapery over the shoulders and chest, a long flowing skirt with a scalloped hem, and a pair of pale violet wing-like membranes at her back. Her hands are bare and pale. Her position, pose and motion come from the blonde girl in the pink cardigan and red dress standing in the foreground of <Video 1>.
+<Subject 2> is the target character in the BACKGROUND, whose appearance comes from <Picture 2>: a small young girl with very long wavy white hair, a pair of small pale horns on her head, a soft white fluffy dress with a rounded collar and long puffed sleeves, a small white ribbon at her chest, a pale white tail-like sash hanging behind her, white tights and fluffy white slippers. Her hands are bare and pale. Her position, pose and motion come from the maid with glasses standing in the background of <Video 1>.
+<Video 1> is the source video being edited.
+
+summary:
+[video editing + reference generation] The target video is an edited version of <Video 1> in which exactly one thing changes: both girls inside the live half of the frame are replaced. The blonde girl in the pink cardigan and red dress standing in the foreground with her arms crossed is completely replaced by <Subject 1>, and the dark-red-haired maid with glasses standing in the background with her palms pressed together is completely replaced by <Subject 2>. Everything else is carried over from <Video 1> unchanged: the split-screen layout with the painted campus scene on the left and the large pale blue panel with its white rose-vine wreath on the right, the cream and brick school building, the blue sky with soft clouds, the green trees, the two figures' positions and their poses, the foreground figure's crossed arms, the background figure's pressed-together palms and the full timing of the shot.
+
+retention_analysis:
+<Subject 1>: partially_preserved - the foreground figure keeps her spot filling the middle-left of the picture area from head to chest, her scale, her crossed arms, the tilt of her head toward the left edge and her slight sway; her long blonde hair, the red hair ribbon, the pink cardigan and the red dress are removed and replaced by the silver-white hair, the pale horns, the pale violet gown with its wing membranes and the same crossed arms of <Picture 1>.
+<Subject 2>: partially_preserved - the background figure keeps her spot on the left of the picture area, her small scale, her stance and her palms pressed together in front of her chest; her dark red hair, her glasses, the dark blue maid dress with its white apron and headdress are removed and replaced by the long wavy white hair, the small pale horns, the white fluffy dress and the pale tail-like sash of <Picture 2>.
+<Video 1>: fully_preserved - the split-screen layout, the pale blue panel with its white rose-vine wreath on the right half, the school building, the sky, the trees, the locked-off camera and the timing are all kept exactly.
+
+detailed_description:
+The target video keeps the flat 2D cel-shaded anime style of <Video 1>, with hard-edged flat colour fills and clean uniform linework. The frame is a fixed SPLIT-SCREEN composition that never changes: the LEFT half of the picture area holds the painted scene and the RIGHT half is a large flat pale blue gradient panel with a delicate white rose-vine wreath drawn as a ring in its middle, and the panel is completely empty with no lettering inside it. The vertical boundary between the scene and the panel stays fixed in every frame. The camera is completely locked off: it does not pan, does not tilt, does not zoom and does not roll. The black letterbox bars stay fixed at the top and bottom of every frame.
+
+[Shot 1] During 00:00.000-00:03.000, one continuous shot, no cut.
+
+From 00:00.000 to 00:03.000, the left half shows a cream-and-brick school building with blue-roofed dormer windows behind a row of tall green trees under a bright blue sky with soft clouds.
+
+<Subject 1> fills the right side of that live half, seen from head to chest and very close to the camera, in a near left-facing profile: her long silver-white hair falls behind her shoulder and out of the bottom of the frame, the pale curved horns rise from her head, her pale lilac eye shows, and her arms are crossed in front of her chest with one hand resting on the opposite upper arm, the pale violet wing membranes showing at the edge of her back. Her head tilts a little and her shoulders rise and fall with quiet breathing.
+
+<Subject 2> stands further back on the left of the live half, seen from head to below the knee: her long wavy white hair falls past her waist, the small pale horns sit on her head, the white fluffy dress with its rounded collar and puffed sleeves covers her, the pale tail-like sash hangs behind her, and both her palms are pressed together in front of her chest. She holds that pose with only a small sway and a slight tilt of the head.
+
+The pale blue panel in the right half of the frame stays empty and unchanged for the whole shot, and nothing is written on it.
+
+Every frame of this shot shows the same <Subject 1> in the foreground and the same <Subject 2> in the background, with no long blonde-haired girl in a pink cardigan and red dress, no red hair ribbon and no dark-red-haired maid with glasses in a dark blue maid dress anywhere in the frame. The right half stays a flat empty pale blue panel with its white rose-vine wreath, with no text, no lettering and no logo.
+
+overall_soundscape: N/A
+
+non_diegetic_music: N/A

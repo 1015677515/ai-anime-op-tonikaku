@@ -1,0 +1,40 @@
+{
+ "_说明": "RTX VSR 超分不走 ComfyUI 节点，由 ffmpeg + NVIDIA RTX VSR 完成。",
+ "_调用方式": {
+  "命令行": "ffmpeg -i <一采或二采产物.mp4> -vf \"scale=1920:1088:flags=lanczos,libplacebo=w=1920:h=1088:upscaler=nvidia_rtx_vsr:nvidia_rtx_vsr_strength=1.0\" -c:v libx264 -crf 16 -pix_fmt yuv420p -movflags +faststart <输出.mp4>",
+  "前置条件": "需 NVIDIA RTX 显卡 + 支持 libplacebo 的 ffmpeg 构建",
+  "替代方案": "ComfyUI 里也可用 TheJOJOLands RTX VSR 节点，但本项目未采用"
+ },
+ "_参数": {
+  "输入分辨率": "1344x768",
+  "输出分辨率": "1920x1088",
+  "scale (vsr-scale)": 2.0,
+  "quality": "ULTRA",
+  "strength": 1.0,
+  "encoding": "8-bit RGB",
+  "输出编码": "libx264 CRF 16 / yuv420p / +faststart",
+  "帧率": 24.0
+ },
+ "_三链路实测对比": {
+  "_说明": "本项目实测三条链路的清晰度（Laplacian 方差，越高越锐）",
+  "A_1344toVSR": {
+   "S10": 273.0,
+   "S11": 446.3,
+   "S12": 276.4,
+   "S13": 414.6
+  },
+  "B_1088p原生": {
+   "S10": 370.1,
+   "S11": 388.5,
+   "S12": 378.7,
+   "S13": 365.0
+  },
+  "C_1088p到VSR": {
+   "S10": 407.3,
+   "S11": 448.6,
+   "S12": 413.9,
+   "S13": 418.4
+  },
+  "_结论": "C 方案四段全部第一，且波动最小（407–449），本项目 S10–S13 采用 C"
+ }
+}

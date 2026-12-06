@@ -1,0 +1,29 @@
+subject_definitions:
+<Subject 1> is the target character whose appearance comes from <Picture 2>: a young woman with very long voluminous wavy orange-red hair with a single loop of hair standing up above her head, a hair ornament of layered gold-and-white petals with a dark brown ribbon bow on the side of her head, narrow amber-orange eyes, long dangling gold earrings, a pale ivory blouse with a high ruffled lace collar and wide bell sleeves, a dark brown corset-like waist cincher with small gold buttons, a dark brown ribbon bow with a gold gemstone at her throat, a full skirt in layered pale ivory, deep brown and burnt-orange panels with fine gold embroidery along its hem, a ruffled white petticoat edge and white lace-up ankle boots with small heels. In this shot she lies in bed with only her head, neck and the shoulders of her nightclothes above the blanket. Her cheeks carry a blush drawn as a few thin separate line strokes, faint and pale. Her position, pose, gesture timing and motion come from the figure in <Video 1>.
+<Video 1> is the source video being edited.
+
+summary:
+[video editing + reference generation] The target video is an edited version of <Video 1> in which exactly one thing changes: the person lying in the bed is completely replaced by <Subject 1>. The short violet hair, the green eyes and the rose-red raglan shirt with its white chest panel are gone, and in their place she has the long wavy orange-red hair with its single loop, the gold-and-white petal ornament, the amber-orange eyes and the dark brown ribbon bow of <Picture 2>. The cheeks keep only a faint pale blush drawn as thin separate line strokes. Everything else is carried over from <Video 1> unchanged: the split-screen layout with the flat pale pink panel on the left half, the large white pillow behind her head, the pale blue and white blanket pulled up to her chest, the dark olive-brown wall behind, the action described below and the full timing of the shot.
+
+retention_analysis:
+<Subject 1>: partially_preserved - the figure keeps her spot in the right half of the frame, her scale, the side-lying pose with the lower half of her face pressed into the pillow, the moment her head drops back and both arms open outward flat onto the bed, and the moment she comes back up half-sitting against the pillow with her face fully visible; his short violet hair, his green eyes, the rose-red raglan shirt with its white chest panel and pale collar are removed and replaced by the long wavy orange-red hair with its single loop, the gold-and-white petal ornament, the amber-orange eyes and the dark brown ribbon bow of <Picture 2>. The heavy blush across both cheeks is kept and is drawn entirely from separate red line hatching, never from a filled colour patch.
+<Video 1>: fully_preserved - the split-screen layout with the pale pink panel and its white floral-and-leaf ornament on the left, the large white pillow, the pale blue and white blanket, the dark olive-brown wall, the locked-off camera and the timing are all kept exactly.
+
+detailed_description:
+The target video keeps the flat 2D cel-shaded anime style of <Video 1>, with hard-edged flat colour fills and clean uniform linework. The frame is a fixed SPLIT-SCREEN composition that never changes: the LEFT half of the picture area is a flat pale pink panel with a thin white inner border and a delicate white floral-and-leaf ornament running down its right edge, and the RIGHT half holds the live painted scene. The panel is completely empty with no lettering inside it, and the vertical boundary between panel and scene stays fixed in every frame. The camera is completely locked off: it does not pan, does not tilt, does not zoom and does not roll. The picture fills the entire frame with no black bars at the top or the bottom.
+
+[Shot 1] During 00:00.000-00:01.458, one continuous shot, no cut.
+
+<Subject 1> lies on her side against a large white pillow in the right half of the picture area, seen from the chest up, with the pale blue and white blanket pulled up over her chest and a dark olive-brown wall behind. Her long wavy orange-red hair spreads across the pillow, the single loop of hair stands up above her head, and the gold-and-white petal ornament rests at the side of her head.
+
+From 00:00.000 to 00:01.083 she holds the side-lying pose with her face turned a little into the pillow, the lower half of her face pressed down against the fabric so that her mouth is hidden, her shoulders settling with quiet breathing while the single loop of hair on top of her head tilts a few degrees.
+
+From about 00:01.083 she drops BACK: her head falls away from the pillow, both arms open outward and away from her body as she goes down flat with her head tipped back, the blanket slipping a little off her shoulder, and her hair lifting and settling with the movement.
+
+From about 00:01.292 she comes back up into a half-sitting position against the pillow with her shoulders up, her long wavy orange-red hair falling forward over her shoulders, and her whole face visible and flushed with a broad blush drawn as dense red line hatching across both cheeks and the bridge of the nose, her eyes shut tight and her mouth pressed shut. Her cheeks carry no filled colour patch: the blush is built entirely from separate red line strokes.
+
+Every frame of this shot shows the same <Subject 1>, with no figure carrying any of the removed features anywhere in the frame. The left half stays a flat empty panel with its white floral ornaments, with no text, no lettering and no logo, and no other person enters the live half. This is a head-and-shoulders shot: her body is covered by the blanket and the nightclothes at every frame, and no skin below her collar is exposed.
+
+overall_soundscape: N/A
+
+non_diegetic_music: N/A

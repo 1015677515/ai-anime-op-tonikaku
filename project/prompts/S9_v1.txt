@@ -1,0 +1,28 @@
+subject_definitions:
+<Subject 1> is the source video in <Video 1>: a single locked-off letterboxed extreme close-up in a flat 2D cel-shaded anime style. Black letterbox bars fill the top 129 rows and the bottom 131 rows of the frame. The frame is filled by the lower half of a girl's face: her lips in the centre, her chin below them, one soft cheek on each side with a warm pink blush across it, the underside of her nose at the top edge, and strands of rose-pink hair hanging down both sides of the face and over the top edge. Her skin is pale and the blush is a soft rose-pink wash. A dark wine-red collar edge shows at the very bottom of the frame. The background is a navy-to-cyan night sky with small sharp stars on the right side of the picture. She is the figure that is being replaced.
+<Subject 2> is the target character whose appearance comes from <Picture 1>: a young whale-maid girl with very long wavy hair that runs from deep navy blue at the roots to bright cyan-blue at the tips, deep blue eyes, a pair of dark navy whale-fin ears, a white lace maid headdress, a dark navy maid dress with white ruffled puff sleeves, a white vertically frilled bodice front and pale skin. In this extreme close-up only her lips, chin, both cheeks, the underside of her nose, a few loose strands of her navy-to-cyan hair and the white frilled collar edge of the navy maid dress at the bottom of the frame are inside the picture. Her position, pose, blush and mouth movement come from the girl in <Video 1>.
+<Video 1> is the source video being edited.
+
+summary:
+[video editing + reference generation] The target video is an edited version of <Video 1> in which exactly one thing changes: the girl's face in the extreme close-up is completely replaced by <Subject 2>. The rose-pink hair strands and the deep wine-red collar edge are gone, and in their place she has loose strands of navy-to-cyan wavy hair hanging at both sides of her face and the white frilled collar edge of the navy maid dress at the bottom of the frame. The pale skin, the soft rose-pink blush across both cheeks, the lips, the chin and the mouth movement are carried over from <Video 1> unchanged, together with the black letterbox bars, the navy-to-cyan starfield with its small sharp stars on the right, the locked-off camera and the full timing of the shot.
+
+retention_analysis:
+<Subject 1>: partially_preserved - the black letterbox bars, the navy-to-cyan night sky with its small sharp stars on the right side, the locked-off camera, the extreme close-up framing of the lower half of the face, the pale skin, the soft blush across both cheeks, the lips, the chin, the underside of the nose and the exact mouth movement are all kept; the rose-pink hair strands and the deep wine-red collar edge are removed.
+<Subject 2>: fully_preserved - the navy-to-cyan hair strands, the pale skin tone, the white frilled collar edge of the navy maid dress and the face shape of <Picture 1> are kept exactly in every frame, on the same face, in the same framing.
+
+detailed_description:
+The target video keeps the flat 2D cel-shaded anime style of <Video 1>, with hard-edged flat colour fills, clean uniform linework, two-tone shadow shapes and the same soft blush wash on the cheeks. The camera is completely locked off: it does not pan, does not tilt, does not zoom and does not roll. The black letterbox bars stay fixed at the top and bottom of every frame. The framing never widens: it stays an extreme close-up of the lower half of the face for the whole shot, so no eyes, no forehead and no full face ever appear.
+
+[Shot 1] During 00:00.000-00:01.208, one continuous shot, no cut.
+
+From 00:00.000 to 00:00.333, <Subject 2>'s lips are closed and relaxed in a small soft line, her chin and cheeks hold still, a few loose strands of her navy-to-cyan hair hang down both sides of her face, and the soft blush sits across her cheeks.
+
+From 00:00.333 to 00:00.500 her lips press together and draw in slightly, becoming a small tight line, and one strand of hair shifts by a pixel or two.
+
+From 00:00.500 to 00:01.208 her lips part and open into a small dark oval as she speaks, the opening widening and closing a little in quick small shapes, her chin dipping faintly with each shape, while her cheeks and the blush hold still and the loose hair strands sway very slightly. The small sharp stars on the right keep twinkling.
+
+Every frame of this shot shows the same <Subject 2> and no rose-pink hair and no deep wine-red collar at any point, and no eyes, forehead or full face ever enter the frame. The right side of the picture stays open night sky, with no building, no ground line, no text and no other person.
+
+overall_soundscape: N/A
+
+non_diegetic_music: N/A

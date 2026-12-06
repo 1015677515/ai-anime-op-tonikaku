@@ -1,0 +1,29 @@
+subject_definitions:
+<Subject 1> is the target character whose appearance comes from <Picture 2>: a young woman with very long voluminous wavy orange-red hair with a single loop of hair standing up above her head, narrow amber-orange eyes, a pale ivory blouse with a high ruffled lace collar and wide bell sleeves, a dark brown corset-like waist cincher with small gold buttons, and a layered skirt in pale ivory, deep brown and burnt-orange panels with fine gold embroidery along its hem. Her hands are bare and pale. Her position, pose, gesture timing and motion come from the short violet-haired boy in <Video 1>.
+<Video 1> is the source video being edited.
+
+summary:
+[video editing + reference generation] The target video is an edited version of <Video 1> in which exactly one thing changes: the short violet-haired boy standing under the trees becomes <Subject 1>. His short violet hair, his green eyes, the mint-green hood of his jacket and the small silver camera in his hands are gone, and in their place the figure has the long wavy orange-red hair with its single loop, the amber-orange eyes, the pale ivory lace-collared blouse, the dark brown waist cincher and the layered ivory, brown and burnt-orange skirt defined by <Picture 2>, holding the same small silver camera the same way. Everything else is carried over from <Video 1> unchanged: the split-screen layout with the pale pink floral panel filling the left half and the live scene on the right, the tall tree trunks and dense green leaves, the level river and the far green bank, the bright blue sky with white clouds, the camera raised to the eye, the tilt of the head and the full timing of the shot.
+
+retention_analysis:
+<Subject 1>: partially_preserved - the figure keeps his spot on the right half of the frame, his scale from the chest up, both hands holding the small silver compact camera up in front of his face, the tilt of his head, the moment the bright flash blooms out of the camera and the small sparkle arcs around it; his short violet hair, his green eyes, the mint-green hood and pale mint-green jacket and his dark collar are removed and replaced by the long wavy orange-red hair with its single loop, the amber-orange eyes, the pale ivory lace-collared blouse with its wide bell sleeves and the dark brown waist cincher of <Picture 2>.
+<Video 1>: fully_preserved - the split-screen layout, the pale pink panel with its white floral scatter on the left half, the tree trunks, the green leaves, the river, the far bank, the blue sky with clouds, the small silver camera and the flash bloom are all kept exactly.
+
+detailed_description:
+The target video keeps the flat 2D cel-shaded anime style of <Video 1>, with hard-edged flat colour fills and clean uniform linework. The frame is a fixed SPLIT-SCREEN composition that never changes: the LEFT half of the picture area is a flat pale pink panel scattered with small white flowers and leaves, and the RIGHT half holds the live painted scene. The vertical boundary between the panel and the scene stays fixed in every frame, and the pale pink panel is completely empty with no lettering inside it. The camera is completely locked off: it does not pan, does not tilt, does not zoom and does not roll. The picture fills the entire frame with no black bars at the top or the bottom.
+
+[Shot 1] During 00:00.000-00:01.500, one continuous shot, no cut.
+
+<Subject 1> stands in the right half of the frame, seen from the chest up in front of a tall dark tree trunk with dense green leaves above: her long wavy orange-red hair frames her face and falls past her shoulders, the single loop of hair stands up above her head, her amber-orange eyes look straight ahead, the pale ivory blouse with its high ruffled lace collar and wide bell sleeves covers her shoulders, and the dark brown waist cincher shows at the bottom of the frame.
+
+Both her bare hands hold a small silver compact camera up in front of her face, the lens aimed at the camera, her fingers curled around its body and her eyes just visible above it. Behind and beside her the level green river runs away to the left, the far bank is thick with green trees, and a bright blue sky with soft white clouds sits above them.
+
+From 00:00.000 to 00:01.000 she holds the camera still and her shoulders rise and fall as she breathes; her head tilts a couple of degrees and her fingers shift on the camera body.
+
+From 00:01.000 to 00:01.500 a bright white flash blooms out of the camera lens and floods the middle of the frame, and thin pale sparkle arcs curve around the flash in a ring, fading as the shot ends.
+
+Every frame of this shot shows the same <Subject 1>, with no short violet-haired boy in a mint-green hooded jacket anywhere in the frame. The left half stays a flat empty pale pink panel with its white floral scatter, with no text, no lettering and no logo. The small silver camera stays in her hands throughout.
+
+overall_soundscape: N/A
+
+non_diegetic_music: N/A

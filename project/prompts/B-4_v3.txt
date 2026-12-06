@@ -1,0 +1,29 @@
+subject_definitions:
+<Subject 1> is the target character whose appearance comes from <Picture 2>: a young woman with very long voluminous wavy orange-red hair with a single loop of hair standing up above her head, a hair ornament of layered gold-and-white petals with a dark brown ribbon bow on the side of her head, narrow amber-orange eyes, and long dangling gold earrings. In this shot she is bare-shouldered and bare-backed above the water line: her shoulders, collarbones and the tops of her arms are exposed with no clothing covering them, and only the plain white draped fabric of a bath towel or the water surface itself hides the rest at the bottom of the frame. Her cheeks carry a blush that is drawn as a few thin separate line strokes, not as a filled colour patch. Her position, pose, expression timing and motion come from the figure in <Video 1>.
+<Video 1> is the source video being edited.
+
+summary:
+[video editing + reference generation] The target video is an edited version of <Video 1> in which exactly one thing changes: the bare-shouldered figure in the pool is completely replaced by <Subject 1>. The short violet hair, the green eyes, the pale peach skin tone and the male face of the original figure are gone, and in their place she has the long wavy orange-red hair with its single loop, the gold-and-white petal hair ornament, the amber-orange eyes, the gold earrings and the pale skin of <Picture 2>. The cheeks keep a blush rendered as a few thin separate line strokes. Everything else is carried over from <Video 1> unchanged: the split-screen layout with the flat pale pink panel and its white floral border on the left half, the pastel pale-green wall in the background, the wide teal-green band of pool water with its paler surface line, the bare shoulders above the water, the calm closed-lip expression, the small turn of the head and the full timing of the shot.
+
+retention_analysis:
+<Subject 1>: partially_preserved - the right figure keeps his spot in the right half of the frame, his scale from the chest up, the bare shoulders and collarbones, the level of the water line across his chest, the small turn of the head toward the right, the small opening of the mouth as he speaks and the blush rendered as thin separate line strokes; the short violet hair, the green eyes, the pale peach skin tone and the male face are removed and replaced by the long wavy orange-red hair with its single loop, the gold-and-white petal ornament, the amber-orange eyes, the gold earrings and the pale skin of <Picture 2>.
+<Video 1>: fully_preserved - the split-screen layout with the pale pink panel and its white floral border on the left, the pastel pale-green wall, the teal-green pool water and its paler surface line, the locked-off camera and the timing are all kept exactly.
+
+detailed_description:
+The target video keeps the flat 2D cel-shaded anime style of <Video 1>, with hard-edged flat colour fills and clean uniform linework. The frame is a fixed SPLIT-SCREEN composition that never changes: the LEFT half of the picture area is a flat pale pink panel framed by delicate white floral ornaments running along its edges, and the RIGHT half holds the live painted scene. The panel is completely empty with no lettering inside it, and the vertical boundary between panel and scene stays fixed in every frame. The camera is completely locked off: it does not pan, does not tilt, does not zoom and does not roll. The picture fills the entire frame with no black bars at the top or the bottom. This segment is 36 frames at twenty-four frames per second, about 1.500 seconds long.
+
+[Shot 1] During 00:00.000-00:01.500, one continuous shot, no cut.
+
+<Subject 1> stands in the pool in the right half of the picture area, seen from the chest up in a near RIGHT-facing profile with her face turned toward the right edge. She is BARE-SHOULDERED and bare-armed above the water line: her shoulders, collarbones, neck and the tops of both arms are fully exposed with no clothing on them at all, and only a plain white towel draped across her chest below the collarbones covers the rest, its soft white folds hanging down out of the bottom of the frame. The pastel pale-green wall fills the background above a wide teal-green band of water whose paler surface line runs horizontally behind her bare shoulder.
+
+From 00:00.000 to 00:00.833 her eyes are half-closed and calm, her mouth closed and relaxed, and only her bare shoulders rise and fall with quiet breathing while the single loop of hair on top of her head leans a few degrees.
+
+From about 00:00.833 she lifts her chin and turns her head a little further toward the right edge and her eyes come fully open.
+
+From about 00:01.250 her mouth opens into a small easy smile with her teeth just showing, her chin still lifted and her bare shoulders staying still above the water line.
+
+Every frame of this shot shows the same <Subject 1> and no figure with short violet hair, no green eyes and no male face anywhere in the frame. The left half stays a flat empty pale pink panel with its white floral border, with no text, no lettering and no logo, and no other person enters the right half.
+
+overall_soundscape: N/A
+
+non_diegetic_music: N/A

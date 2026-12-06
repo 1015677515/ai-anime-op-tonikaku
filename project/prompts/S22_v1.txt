@@ -1,0 +1,31 @@
+subject_definitions:
+<Subject 1> is the target character on the RIGHT of the pair, whose appearance comes from <Picture 1>: a young whale-maid girl with very long wavy hair that runs from deep navy blue at the roots to bright cyan-blue at the tips, a dark navy maid dress with a ruffled white hem, a white ruffled petticoat edge, a blue-and-white vertically striped underskirt with gold embroidery along its hem, white tights and dark navy Mary-Jane shoes. Only her skirt hem, her white tights and her shoes are visible in this shot. Her position and motion come from the girl in the white dress on the right of <Video 1>.
+<Subject 2> is the target character on the LEFT of the pair, whose appearance comes from <Picture 2>: a young woman with a full skirt in layered pale ivory, deep brown and burnt-orange panels with fine gold embroidery along its hem, a ruffled white petticoat edge below it, pale tights and white lace-up ankle boots with small heels. Only her skirt hem, her tights and her boots are visible in this shot. Her position and motion come from the figure in the white trousers on the left of <Video 1>.
+<Video 1> is the source video being edited.
+
+summary:
+[video editing + reference generation] The target video is an edited version of <Video 1> in which exactly two things change: the two pairs of legs standing on the pale ground belong to <Subject 1> on the right and <Subject 2> on the left instead of the original girl's white dress and the original boy's white trousers. Everything else is carried over from <Video 1> unchanged: the full-frame composition, the opening moment where a large soft-edged red shape sweeps across the frame and covers the picture, the pale sandy ground, the pale stone steps and railing in the background, the small dark red petals drifting down and past the legs, the locked-off camera and the full timing of the shot.
+
+retention_analysis:
+<Subject 1>: partially_preserved - the right figure keeps her exact spot, her scale, the two feet planted side by side and the outward flare of the skirt hem above them; the flat white dress with its pale blue shading is removed and replaced by the navy overskirt with its ruffled white hem, the white petticoat edge, the striped blue-and-white underskirt with gold embroidery, the white tights and the dark navy Mary-Jane shoes of <Picture 1>.
+<Subject 2>: partially_preserved - the left figure keeps her spot, her scale, the two feet planted side by side and the straight fall of the trouser leg; the white trousers and plain white shoes are removed and replaced by the ivory, deep brown and burnt-orange layered skirt hem with its gold embroidery, the white petticoat edge, the pale tights and the white lace-up ankle boots of <Picture 2>.
+<Video 1>: fully_preserved - the full-frame composition, the red wipe at the start, the pale sandy ground, the stone steps and railing, the drifting dark red petals and the locked-off camera are all kept exactly.
+
+detailed_description:
+The target video keeps the flat 2D cel-shaded anime style of <Video 1>, with hard-edged flat colour fills and clean uniform linework. The camera is completely locked off: it does not pan, does not tilt, does not zoom and does not roll. The picture fills the entire frame with no black bars in every frame. The shot is a ground-level view: only legs, skirt hems and shoes are inside the frame, and no face, no torso and no hands ever appear.
+
+[Shot 1] During 00:00.000-00:00.250. A large soft-edged shape of deep flat red sweeps in from the right and fills most of the frame, with a corner of the deep navy starfield still visible at the upper left. The red edge softens and thins, then clears off the frame to the left.
+
+[Shot 2] During 00:00.250-00:01.708. The picture settles on a view of two pairs of legs standing side by side on pale sandy ground, with pale stone steps and a white railing behind them.
+
+On the right, <Subject 1>'s legs fill the right half of the frame from the knee down: the navy overskirt with its ruffled white hem and the white petticoat edge hang down to mid-calf, the blue-and-white striped underskirt with its gold embroidered hem shows below them, the white tights run down to the ankles, and the dark navy Mary-Jane shoes stand flat on the ground with the feet slightly apart.
+
+On the left, <Subject 2>'s legs fill the left half of the frame from the knee down: the layered skirt hem in ivory, deep brown and burnt orange with its fine gold embroidery hangs to mid-calf, the white petticoat edge shows below, the pale tights run down, and the white lace-up ankle boots with their small heels stand flat with the feet close together.
+
+Small dark red petals drift down through the frame and pass close to the legs, one settling on the ground and others sliding out of the bottom of the picture. The two pairs of legs shift by only a few pixels as the weight settles, and nothing else in the frame moves.
+
+Every frame of this shot shows only the legs and skirt hems of <Subject 1> on the right and <Subject 2> on the left, with no white dress, no white trousers and no plain white shoes anywhere in the frame. The ground and background stay the same pale sandy surface with the stone steps, with no text and no other person.
+
+overall_soundscape: N/A
+
+non_diegetic_music: N/A

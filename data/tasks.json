@@ -1,0 +1,182 @@
+{
+  "_说明": "夜跑任务清单。调度器只按本文件执行，改任务只需改这里。",
+  "_字段说明": {
+    "id": "段名，必须与 prompts/<id>_v*.txt 对应",
+    "who": "角色，如 A / AB / CDE",
+    "start": "原片起始帧",
+    "end": "原片结束帧",
+    "deliver": "交付帧数（裁尾后）",
+    "run": "运行帧数（生成时，通常>=deliver）",
+    "ref": "参考视频目录：720p_full / 720p_alt / 720p_<seg>_73帧",
+    "priority": "数字越小越先跑；1=重跑，5=新段",
+    "note": "备注，仅供人看"
+  },
+  "batch": "2026-11-30_reto",
+  "tasks": [
+    {
+      "id": "S14red",
+      "who": "H,I",
+      "start": 1329,
+      "end": 1400,
+      "deliver": 45,
+      "run": 56,
+      "ref": "720p_full",
+      "priority": 1,
+      "note": "v4：人物被画幅切一半+居中，末段推卡"
+    },
+    {
+      "id": "S14blue",
+      "who": "H,I",
+      "start": 1329,
+      "end": 1400,
+      "deliver": 27,
+      "run": 39,
+      "ref": "720p_full",
+      "priority": 1,
+      "note": "v2：蓝卡在右，成年龙被切一半"
+    },
+    {
+      "id": "S7",
+      "who": "A,B",
+      "start": 681,
+      "end": 747,
+      "deliver": 67,
+      "run": 73,
+      "ref": "720p_full",
+      "priority": 1,
+      "note": "v3：恢复头发/衣摆飘动"
+    },
+    {
+      "id": "S16",
+      "who": "A",
+      "start": 1401,
+      "end": 1436,
+      "deliver": 18,
+      "run": 22,
+      "ref": "720p_alt",
+      "priority": 5,
+      "note": "新段"
+    },
+    {
+      "id": "S17",
+      "who": "A",
+      "start": 1437,
+      "end": 1452,
+      "deliver": 16,
+      "run": 22,
+      "ref": "720p_full",
+      "priority": 5,
+      "note": "新段：手与男主手掌重叠"
+    },
+    {
+      "id": "S18",
+      "who": "A,B",
+      "start": 1453,
+      "end": 1471,
+      "deliver": 19,
+      "run": 22,
+      "ref": "720p_full",
+      "priority": 5,
+      "note": "新段：背景换A发色瞳色"
+    },
+    {
+      "id": "S20a",
+      "who": "A,B",
+      "start": 1795,
+      "end": 1826,
+      "deliver": 32,
+      "run": 39,
+      "ref": "720p_full",
+      "priority": 5,
+      "note": "新段：两臂分属A和B"
+    },
+    {
+      "id": "S20b",
+      "who": "A,B",
+      "start": 1827,
+      "end": 1839,
+      "deliver": 13,
+      "run": 22,
+      "ref": "720p_full",
+      "priority": 5,
+      "note": "新段"
+    },
+    {
+      "id": "S20c",
+      "who": "A,B",
+      "start": 1840,
+      "end": 1856,
+      "deliver": 17,
+      "run": 22,
+      "ref": "720p_full",
+      "priority": 5,
+      "note": "新段：镜头旋转"
+    },
+    {
+      "id": "S21",
+      "who": "A,B",
+      "start": 1857,
+      "end": 1897,
+      "deliver": 41,
+      "run": 56,
+      "ref": "720p_full",
+      "priority": 5,
+      "note": "新段"
+    },
+    {
+      "id": "S22",
+      "who": "A,B",
+      "start": 1898,
+      "end": 1938,
+      "deliver": 41,
+      "run": 56,
+      "ref": "720p_full",
+      "priority": 5,
+      "note": "新段：只拍腿"
+    },
+    {
+      "id": "S23",
+      "who": "A,B",
+      "start": 1939,
+      "end": 1974,
+      "deliver": 36,
+      "run": 39,
+      "ref": "720p_full",
+      "priority": 5,
+      "note": "新段：保留婚纱头盖"
+    },
+    {
+      "id": "S24",
+      "who": "A",
+      "start": 1975,
+      "end": 2010,
+      "deliver": 36,
+      "run": 39,
+      "ref": "720p_full",
+      "priority": 5,
+      "note": "新段"
+    },
+    {
+      "id": "S25",
+      "who": "A,B",
+      "start": 2011,
+      "end": 2038,
+      "deliver": 28,
+      "run": 39,
+      "ref": "720p_full",
+      "priority": 5,
+      "note": "新段"
+    },
+    {
+      "id": "S14test",
+      "who": "H,I",
+      "start": 1329,
+      "end": 1400,
+      "deliver": 72,
+      "run": 73,
+      "ref": "720p_full",
+      "priority": 9,
+      "note": "实验：首帧锚定（用户拼），生成无卡片全片"
+    }
+  ]
+}

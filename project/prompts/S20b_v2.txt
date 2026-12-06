@@ -1,0 +1,31 @@
+subject_definitions:
+<Subject 1> is the target character on the LEFT of the frame, whose appearance comes from <Picture 1>: a young whale-maid girl with very long wavy hair that runs from deep navy blue at the roots to bright cyan-blue at the tips, one single loop of hair standing up above her head, a pair of dark navy whale-fin ears at the sides of her head, deep blue eyes that are half-lidded and calm, a white lace maid headdress with ruffled trim and a small blue bow, a dark navy maid dress with white ruffled puff sleeves, a white vertically frilled bodice front, a navy corset panel with small gold buttons, a white ruffled apron, a large white bow at the back of her waist, a blue-and-white vertically striped underskirt with gold embroidery along its hem, white tights and dark navy Mary-Jane shoes. Her position, pose and motion come from the girl on the left of <Video 1>.
+<Subject 2> is the target character on the RIGHT of the frame, seen only from BEHIND, whose appearance comes from <Picture 2>: a young woman with very long voluminous wavy orange-red hair, a single loop of hair standing up above her head, a hair ornament of layered gold-and-white petals with a dark brown ribbon bow on the side of her head. Only the back of her head and her huge mass of orange-red hair are visible in this shot, never her face. Her position, pose and motion come from the boy on the right of <Video 1>.
+<Video 1> is the source video being edited.
+
+summary:
+[video editing + reference generation] The target video is an edited version of <Video 1> in which exactly two things change: the two heads that fill the frame in extreme close-up are replaced. The girl with straight rose-pink hair and the purple hair band becomes <Subject 1>, seen from three-quarters facing the camera with her eyes half-lidded. The short violet-haired boy becomes <Subject 2>, seen only from behind as a huge mass of orange-red hair. Everything else is carried over from <Video 1> unchanged: the deep navy starfield with its small sharp stars behind them, the two heads filling the whole frame from top to bottom and from edge to edge, their very close spacing, the small pale fist of a hand pressed between them near the middle of the frame, the way <Subject 1>'s eyes slowly close and then open again, the way <Subject 2>'s head turns slightly, and the full timing of the shot. The picture fills the entire frame with no black bars at the top or the bottom.
+
+retention_analysis:
+<Subject 1>: partially_preserved - the figure keeps her spot filling the left half of the frame, the extreme close-up scale of her head and shoulder, her three-quarter turn toward the camera, the half-lidded calm eyes, the slow closing of those eyes near the middle of the shot and their opening again at the end, and the way a few strands of hair fall across her cheek; her rose-pink hair and the purple hair band are removed and replaced by the navy-to-cyan wavy hair, the single loop of hair, the white lace maid headdress with its small blue bow and the whale-fin ears of <Picture 1>, and her pale blouse is replaced by the navy maid dress bodice with its white frilled front.
+<Subject 2>: partially_preserved - the figure keeps his spot filling the right half of the frame and the extreme close-up scale of the back of his head, the large rounded silhouette of hair and the small turn of the head partway through; his short violet hair and the green hooded jacket collar are removed and replaced by the very long voluminous orange-red wavy hair with its single standing loop and the gold-and-white petal hair ornament with its dark brown ribbon bow of <Picture 2>. His face is never shown.
+<Video 1>: fully_preserved - the deep navy starfield with its small sharp stars, the two heads filling the frame, their close spacing, the small pale fist between them and the timing are all kept exactly.
+
+detailed_description:
+The target video keeps the flat 2D cel-shaded anime style of <Video 1>, with hard-edged flat colour fills and clean uniform linework. The camera is completely locked off: it does not pan, it does not tilt, it does not zoom and it does not roll. The picture fills the entire frame with no black bars at the top or the bottom: the deep navy starfield runs all the way to every edge of the picture.
+
+THIS SHOT IS AN EXTREME CLOSE-UP OF TWO HEADS AND ONE SMALL FIST. There is no wide view, no full body and no scenery other than the starfield. <Subject 1>'s head and one shoulder fill the left half of the frame from top to bottom, and the back of <Subject 2>'s head fills the right half, the two of them almost touching. Between them, low in the middle of the frame, sits one small pale fist with the fingers curled, the wrist hidden below the frame edge.
+
+[Shot 1] During 00:00.000-00:00.542, one continuous shot, no cut. Both heads hold their places and only small things change.
+
+<Subject 1> faces the camera in a three-quarter view, her navy-to-cyan wavy hair falling around her face, the white lace maid headdress sitting on top with its small blue bow, the whale-fin ears showing at the sides of her hair, and her deep blue eyes half-lidded and calm. A few loose strands fall across her cheek. Her shoulder and the white frilled edge of her navy maid bodice show at the bottom of the frame.
+
+<Subject 2> is seen purely from behind: the back of her head and her enormous mass of orange-red wavy hair fill the right half of the frame, the single standing loop of hair rising at the top, the gold-and-white petal ornament with its dark brown ribbon bow tucked at the side. Not one feature of her face is visible.
+
+The small pale fist sits between them in the lower middle of the frame, fingers curled, motionless. The deep navy starfield with its small sharp stars shows in the narrow gaps around the two heads and below the fist.
+
+Every frame shows the same <Subject 1> on the left and the same <Subject 2> from behind on the right, with no rose-pink-haired girl with a purple hair band and no short violet-haired boy in a green hooded jacket anywhere in the frame. <Subject 2>'s face never appears. The picture is full-frame with no black bars anywhere.
+
+overall_soundscape: N/A
+
+non_diegetic_music: N/A
